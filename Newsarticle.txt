@@ -1,0 +1,361 @@
+
+URL: https://www.bbc.com/news/articles/c4g4px01380o
+Title: The Papers: 'US troops gather in Gulf' and 'Strictly No Baftas'
+Locations: []
+------------------------------
+URL: https://www.bbc.com/news/articles/cwyk5v8vw05o
+Title: Prospect of US-Iran talks puts Netanyahu under pressure
+Locations: []
+------------------------------
+URL: https://www.npr.org/2026/03/24/nx-s1-5746626/cuba-doctors-mission-blockade
+Title: Cuba sends doctors on medical missions. The U.S. isn't a fan
+Locations: ['Florida']
+------------------------------
+URL: https://www.npr.org/2026/03/25/g-s1-115053/rubio-plans-travel-to-france-to-sell-iran-war-to-skeptical-g7-allies
+Title: Rubio plans travel to France to sell Iran war to skeptical G7 allies
+Locations: []
+------------------------------
+URL: https://www.theverge.com/science/899891/nasa-moon-base-mars-nuclear-power-jared-isaacman
+Title: NASA wants to put a $20 billion base on the Moon
+Locations: []
+------------------------------
+URL: https://www.yahoo.com/news/articles/german-president-warns-trumps-return-082308270.html
+Title: German president calls Iran war a disastrous mistake, in rare rebuke of Trump
+Locations: []
+------------------------------
+URL: https://www.theverge.com/policy/899855/ice-airports-tsa-shutdown-dhs-jfk
+Title: What is ICE actually doing at the airport?
+Locations: []
+------------------------------
+URL: https://www.jezebel.com/trump-posts-wagers-oil-futures-iran-war-insider-trading-grift-stock-market-manipulation-prediction-markets
+Title: Millions Are Being Wagered by People Who Seem to Know Exactly What Trump Will Post Next
+Locations: []
+------------------------------
+URL: https://finance.yahoo.com/sectors/energy/articles/loud-explosions-reportedly-rock-tehran-113103203.html
+Title: Loud Explosions Reportedly Rock Tehran As Iran Warns Gulf Neighbors Of Energy Retaliation If Trump Attacks Power Grid: Dow Futures Trade Flat
+Locations: []
+------------------------------
+URL: https://abcnews.com/Politics/questions-swirl-status-peace-talks-trump-touts-progress/story?id=131360794
+Title: Questions swirl about status of peace talks as Trump touts progress, Iran pushes back
+Locations: []
+------------------------------
+URL: https://www.vox.com/today-explained-newsletter/483752/markwayne-mullin-dhs-secretary
+Title: The former MMA fighter running DHS
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/video/newsfeed/2026/3/24/trump-claims-us-has-achieved-regime-change-received-present-from-iran
+Title: Trump claims US has achieved ‘regime change’, ‘received present’ from Iran
+Locations: []
+------------------------------
+URL: https://www.salon.com/2026/03/24/regime-change-in-cuba-could-benefit-wealthy-republicans/
+Title: Regime change in Cuba could benefit wealthy Republicans
+Locations: []
+------------------------------
+URL: https://www.theatlantic.com/newsletters/2026/03/trump-markets-decision-making-iran/686526/
+Title: A Useful Way to Understand Trump’s Decision Making
+Locations: []
+------------------------------
+URL: https://www.vox.com/politics/483791/iran-war-trump-george-w-bush-tucker-carlson-rogan
+Title: Is Trumpism dead?
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/video/newsfeed/2026/3/24/activists-label-larry-ellisons-yacht-the-trump-propagandist
+Title: Activists label Larry Ellison’s yacht ‘The Trump Propagandist’
+Locations: []
+------------------------------
+URL: https://www.jezebel.com/senior-citizen-successfully-votes-by-mail
+Title: Senior Citizen Successfully Votes by Mail After Ranting Against Voting by Mail
+Locations: ['Memphis']
+------------------------------
+URL: https://www.aljazeera.com/video/the-bottom-line/2026/3/24/why-is-trump-asking-for-europes-help-in-war-on-iran
+Title: Why is Trump asking for Europe’s help in war on Iran?
+Locations: []
+------------------------------
+URL: https://www.jezebel.com/delta-airlines-travel-perks-congress-suspended-tsa-wait-times-ice-dhs-funding-republicans-trump
+Title: Delta Airlines Suspends Travel Perks for Congress, Because Screw Those Lazy Legislators
+Locations: ['Atlanta']
+------------------------------
+URL: https://www.theatlantic.com/ideas/2026/03/catholic-church-trump-immigration/686510/
+Title: Why America’s Catholic Bishops Started Sounding Liberal
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/video/newsfeed/2026/3/25/parsi-no-deal-without-both-sides-giving-something-to-the
+Title: Parsi: No deal ‘’without both sides giving something to the other’
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/economy/2026/3/25/iran-says-non-hostile-ships-can-pass-safely-through-strait-of-hormuz
+Title: Iran says ‘non-hostile’ ships can pass safely through Strait of Hormuz
+Locations: []
+------------------------------
+URL: https://newrepublic.com/post/208125/brutal-poll-cnn-men-abandoning-trump
+Title: Brutal Poll Says Men Are Abandoning Trump
+Locations: []
+------------------------------
+URL: https://apnews.com/article/trump-iran-talks-objectives-e27ba37004edf6dc241417ad11c87760
+Title: DE-ESCALATION SKEPTICISM
+Locations: []
+------------------------------
+URL: https://alltoc.com/politics/what-did-trump-postpone-about-iran-strikes
+Title: What did Trump postpone about Iran strikes? #politics
+Locations: []
+------------------------------
+URL: https://www.salon.com/2026/03/24/test-run-bannon-says-ice-presence-at-airports-is-practice-for-midterms/
+Title: “Test run”: Bannon says ICE presence at airports is practice for midterms
+Locations: []
+------------------------------
+URL: https://www.techdirt.com/2026/03/24/the-trump-admins-own-investigators-found-no-eu-internet-censorship-so-they-ignored-the-findings/
+Title: The Trump Admin’s Own Investigators Found No EU Internet Censorship. So They Ignored The Findings.
+Locations: []
+------------------------------
+URL: https://www.salon.com/2026/03/24/saudi-arabia-tells-trump-to-seize-historic-moment-and-continue-war-on-iran-report/
+Title: Saudi Arabia tells Trump to seize “historic moment” and continue war on Iran: report
+Locations: ['Palm Beach']
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/trump-keeps-up-claims-of-talks-with-the-right-people-in-iran
+Title: Trump keeps up claims of talks with ‘the right people’ in Iran
+Locations: []
+------------------------------
+URL: https://www.snopes.com//fact-check/pope-leo-xiv-trump-quote/
+Title: Did Pope Leo XIV call Trump 'vicious, old bas***d'? Don't be fooled
+Locations: []
+------------------------------
+URL: https://www.straitstimes.com/world/middle-east/iran-sends-waves-of-missiles-into-israel-dismisses-trumps-talk-of-negotiations-as-fake-news
+Title: IRAN RAINS MISSILES INTO ISRAEL
+Locations: []
+------------------------------
+URL: https://alltoc.com/politics/why-deploy-ice-agents-to-airports
+Title: Why deploy ICE agents to airports? #politics
+Locations: []
+------------------------------
+URL: https://www.cbc.ca/news/world/trump-administration-totalenergies-offshore-wind-9.7139677
+Title: U.S. to pay French company $1B to scrap offshore wind projects
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/aid-flotilla-vessel-arrives-in-cuba-amid-us-driven-energy-crisis
+Title: Aid flotilla vessel arrives in Cuba amid US-driven energy crisis
+Locations: []
+------------------------------
+URL: https://theintercept.com/2026/03/24/82nd-airborne-leadership-ordered-to-middle-east-as-trump-iran-war/
+Title: Leaders of Elite Paratrooper Unit Ordered to Middle East as Trump Weighs Iran Ground War
+Locations: []
+------------------------------
+URL: https://newrepublic.com/post/208135/trump-sending-army-troops-gulf-82nd-airborne-deal
+Title: Trump Sending Troops to the Gulf Despite Claiming He Wants a Deal
+Locations: []
+------------------------------
+URL: https://www.salon.com/2026/03/24/trumps-iran-war-price-tag-just-keeps-rising/
+Title: Trump’s Iran war price tag just keeps rising
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/is-the-us-talking-to-irans-mohammad-bagher-ghalibaf-and-who-is-he
+Title: Is the US talking to Iran’s Mohammad Bagher Ghalibaf, and who is he?
+Locations: []
+------------------------------
+URL: https://www.nbcnews.com/politics/elections/nc-senate-republican-leader-phil-berger-concedes-recount-sam-page-rcna265000
+Title: N.C. Senate's top Republican concedes in primary decided by 23 votes
+Locations: []
+------------------------------
+URL: https://nypost.com/2026/03/24/us-news/john-brennan-slammed-for-saying-he-believes-iran-more-than-trump/
+Title: Ex-CIA Director John Brennan slammed for saying he believes Iran more than Trump: ‘Terrorists over the USA’
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/mohammad-bagher-zolghadr-succeeds-slain-larijani-as-iran-security-chief
+Title: Iran names successor to security chief killed in US-Israeli attack
+Locations: []
+------------------------------
+URL: https://www.techdirt.com/2026/03/24/merger-synergies-cbs-news-fires-workers-shutters-100-year-old-cbs-radio/
+Title: ‘Merger Synergies’: CBS News Fires Workers, Shutters 100 Year Old CBS Radio
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/us-says-theyre-talking-iran-says-theyre-not-whos-telling-the-truth
+Title: US says they’re talking, Iran says they’re not. Who’s telling the truth?
+Locations: []
+------------------------------
+URL: https://www.cbc.ca/news/world/minnesota-sues-trump-administration-9.7141049
+Title: Minnesota sues Trump administration for access to evidence in killings of Renée Good, Alex Pretti
+Locations: ['Minneapolis']
+------------------------------
+URL: https://www.nbcnews.com/politics/elections/democrat-flips-republican-florida-house-seat-includes-trump-mar-lago-rcna264660
+Title: Democrat flips Republican-held Florida state House district that includes Trump’s Mar-a-Lago
+Locations: ['Palm Beach']
+------------------------------
+URL: https://economictimes.indiatimes.com/markets/commodities/news/gold-climbs-over-2-on-softer-dollar-easing-fears-of-higher-interest-rates/articleshow/129789686.cms
+Title: Gold climbs over 2% on softer dollar, easing fears of higher interest rates
+Locations: []
+------------------------------
+URL: https://theweek.com/environment/us-french-firm-billion-wind-farms
+Title: US gives French firm $1B to quit wind farms
+Locations: []
+------------------------------
+URL: https://www.snopes.com//fact-check/trump-talarico-insult-jesus/
+Title: Did Trump call James Talarico's support of trans people an 'insult to Jesus'?
+Locations: []
+------------------------------
+URL: https://crooksandliars.com/2026/03/trump-considers-gold-social-security-cards
+Title: Trump Considers Gold Social Security Cards After Seeing Elvis Had One In Graceland Visit
+Locations: ['Memphis']
+------------------------------
+URL: https://crooksandliars.com/2026/03/will-ice-agents-demand-see-your-papers
+Title: Will ICE Agents Demand To See Your Papers At Airports?
+Locations: []
+------------------------------
+URL: https://dailycaller.com/2026/03/24/jb-pritzker-blames-trump-for-student-allegedly-murdered-by-illegal-alien-but-suspect-released-under-biden/
+Title: JB Pritzker Blames Trump For Student Allegedly Murdered By Illegal Alien — But Suspect Released Under Biden
+Locations: []
+------------------------------
+URL: https://www.salon.com/2026/03/24/trumps-cabinet-retreats-behind-military-gates/
+Title: Trump’s Cabinet retreats behind military gates
+Locations: []
+------------------------------
+URL: https://crooksandliars.com/2026/03/trump-throws-hegseth-under-bus-after-war
+Title: Trump Throws Hegseth Under The Bus After War Tanks Stock Market: 'You Said Let's Do It'
+Locations: []
+------------------------------
+URL: https://www.dailysignal.com/2026/03/24/republicans-pitch-trump-on-funding-all-of-dhs-but-deportations/
+Title: Republicans Pitch Trump on Funding All of DHS but Deportations
+Locations: []
+------------------------------
+URL: https://www.dailysignal.com/2026/03/24/exclusive-critical-swing-state-poll-shows-trump-retains-high-support-among-base/
+Title: EXCLUSIVE: Critical Swing State Poll Shows Trump Retains High Support Among Base
+Locations: []
+------------------------------
+URL: https://crooksandliars.com/2026/03/trump-blocks-senate-deal-solve-airport-tsa
+Title: Trump Blocks Senate Deal To Solve Airport TSA Funding Crisis
+Locations: []
+------------------------------
+URL: https://thepointsguy.com/news/allegiant-waives-change-cancel-fees-government-shutdown-tsa/
+Title: Allegiant waives change, cancel fees through end of the government shutdown as security lines grow
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/opinions/2026/3/24/keir-starmers-policy-on-the-iran-war-is-a-recipe-for-catastrophe
+Title: Keir Starmer’s policy on the Iran war is a recipe for catastrophe
+Locations: []
+------------------------------
+URL: https://dailycaller.com/2026/03/24/dave-smith-trump-destroyed-presidency-iran-war/
+Title: Comic Dave Smith Says Trump ‘Destroyed’ His Own Presidency With Iran War
+Locations: []
+------------------------------
+URL: https://dailycaller.com/2026/03/24/john-brennan-ms-now-iran-trump/
+Title: Obama-Era CIA Director Tells MS NOW He’ll Take Iran’s Word Over Trump’s
+Locations: ['Palm Beach']
+------------------------------
+URL: https://www.aljazeera.com/opinions/2026/3/24/the-us-should-end-the-war-asap
+Title: The US should end the war asap
+Locations: []
+------------------------------
+URL: https://www.theatlantic.com/ideas/2026/03/afghanistan-refugees-trump-immigration/686508/
+Title: Abandoned by America
+Locations: []
+------------------------------
+URL: http://nymag.com/intelligencer/article/trump-calls-mail-voting-cheating-except-when-he-does-it.html
+Title: Trump Calls Voting by Mail ‘Cheating’ (Except When He Does It)
+Locations: ['Palm Beach']
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/pakistan-ready-to-host-us-iran-talks-can-latest-peace-push-work
+Title: Pakistan ‘ready to host US-Iran talks’: Can latest peace push work?
+Locations: []
+------------------------------
+URL: https://newrepublic.com/article/208114/trump-stephen-miller-immigration-panic
+Title: Trump Throws Stephen Miller Under the Bus in Surprise Show of Panic
+Locations: []
+------------------------------
+URL: https://reason.com/2026/03/24/trump-ayatollah-inc/
+Title: Trump-Ayatollah Inc.
+Locations: []
+------------------------------
+URL: https://radaronline.com/p/trump-begs-republicans-pass-save-act-for-jesus-bizarre-rant/
+Title: Trump Begs Republicans to Pass SAVE Act 'for Jesus' — As He Urges Lawmakers to Work Through Easter in Bizarre Rant
+Locations: []
+------------------------------
+URL: https://www.dailysignal.com/2026/03/24/trump-demands-more-from-nato-as-gulf-states-hit-so-hard/
+Title: Trump Demands More From NATO as Gulf States ‘Hit So Hard’
+Locations: []
+------------------------------
+URL: https://crooksandliars.com/2026/03/fox-news-cuts-trump-he-rails-about-joe
+Title: Fox News Cuts Off Trump As He Rails About Joe Kent's Dead Wife
+Locations: []
+------------------------------
+URL: https://newrepublic.com/post/208119/lauren-boebert-fact-check-airports-ice-tsa
+Title: Lauren Boebert Hit With Brutal Fact-Check on Airport Chaos
+Locations: ['Palm Beach']
+------------------------------
+URL: https://www.aljazeera.com/features/2026/3/25/amid-us-israeli-attacks-people-in-iran-struggle-to-survive-ailing-economy
+Title: Amid US-Israeli attacks, people in Iran struggle to survive ailing economy
+Locations: ['Washington']
+------------------------------
+URL: https://dailycaller.com/2026/03/24/piers-morgan-baffled-as-jesse-ventura-says-trump-faked-assassination-attempt-in-pennsylvania/
+Title: Piers Morgan Baffled As Jesse Ventura Says Trump Faked Assassination Attempt In Pennsylvania
+Locations: ['Palm Beach']
+------------------------------
+URL: https://www.usmagazine.com/celebrity-news/news/vince-gill-doesnt-have-much-respect-for-president-trump/
+Title: Vince Gill Says He Doesn't Have 'Much Respect' for President Donald Trump
+Locations: []
+------------------------------
+URL: https://crooksandliars.com/2026/03/mcgovern-blasts-trumps-4-day-golf-trip-gas
+Title: McGovern Blasts Trump's 4-Day Golf Trip As Gas Prices Soared
+Locations: []
+------------------------------
+URL: https://www.snopes.com//fact-check/mullin-chevron-stock-us-venezuela/
+Title: Sen. Markwayne Mullin bought Chevron, Raytheon stock days before Maduro capture
+Locations: []
+------------------------------
+URL: https://www.aljazeera.com/news/2026/3/24/nasa-to-spend-20bn-on-moon-base-nuclear-powered-mars-spacecraft
+Title: NASA to spend $20bn on moon base, nuclear-powered Mars spacecraft
+Locations: []
+------------------------------
+URL: https://www.naturalnews.com/2026-03-25-president-trump-hints-at-unspecified-energy-agreement-with-iran-amid-regional-tensions.html
+Title: President Trump Hints at Unspecified Energy Agreement with Iran Amid Regional Tensions
+Locations: []
+------------------------------
+URL: https://www.advocate.com/politics/national/trump-confusion-ice-tsa-airports
+Title: Senior Trump officials seem to have no idea what ICE agents are supposed to be doing at airports
+Locations: []
+------------------------------
+URL: https://reason.com/2026/03/25/trump-and-mullin-insist-that-politics-should-prevail-over-principle/
+Title: Donald Trump and Markwayne Mullin Insist That Politics Should Prevail Over Principle
+Locations: []
+------------------------------
+URL: https://www.boredpanda.com/viral-jesse-watters-video-spring-breakers-answer-questions-about-news/
+Title: Viral Video Shows Spring Breakers Answer Questions About The News In The Most Vapid Ways Imaginable
+Locations: []
+------------------------------
+URL: http://nymag.com/intelligencer/article/trump-caves-on-dhs-shutdown-bets-agenda-on-risky-plan-b.html
+Title: Trump Caves on DHS Shutdown, Bets Agenda on Risky Plan B
+Locations: []
+------------------------------
+URL: https://www.rawstory.com/trump-iran-2676612957/
+Title: Trump blurts out 'striking admission' on Iran — and signals big problem: report
+Locations: []
+------------------------------
+URL: https://www.rawstory.com/trump-popularity-male-voters/
+Title: 'No way on God's green earth' can GOP majority survive Trump's cratering polls: data guru
+Locations: ['Palm Beach']
+------------------------------
+URL: http://nymag.com/intelligencer/article/trumps-brutalization-of-cuba-is-both-cruel-and-pointless.html
+Title: Trump’s Brutalization of Cuba Is Both Cruel and Pointless
+Locations: []
+------------------------------
+URL: https://www.memeorandum.com/260324/p17
+Title: 'What If Donald Shouts at Me?' Trump Sours on British Leader Over Iran War (Michael D. Shear/New York Times)
+Locations: []
+------------------------------
+URL: https://www.bbc.com/news/articles/c4g4px01380o
+Title: The Papers: 'US troops gather in Gulf' and 'Strictly No Baftas'
+Locations: [{'evidence': 'The Daily Mirror says the six-time Olympic champion cyclist, Sir Chris Hoy, has launched a new campaign...', 'location': '', 'reason': ''}]
+------------------------------
+URL: https://www.bbc.com/news/articles/cwyk5v8vw05o
+Title: Prospect of US-Iran talks puts Netanyahu under pressure
+Locations: [{'evidence': "There is still widespread speculation over Donald Trump's motivation for opening a new dialogue with Tehran; negotiations have been used by the White House before as a smokescreen for military escalation, and thousands of US marines are currently being sent to the Middle East.", 'location': '', 'reason': ''}]
+------------------------------
+URL: https://www.npr.org/2026/03/24/nx-s1-5746626/cuba-doctors-mission-blockade
+Title: Cuba sends doctors on medical missions. The U.S. isn't a fan
+Locations: [{'evidence': 'She ends up deciding to flee, even though she had no passport, no idea where to go and no idea what her future held.', 'location': '', 'reason': ''}]
+------------------------------
+URL: https://www.npr.org/2026/03/25/g-s1-115053/rubio-plans-travel-to-france-to-sell-iran-war-to-skeptical-g7-allies
+Title: Rubio plans travel to France to sell Iran war to skeptical G7 allies
+Locations: [{'evidence': "Nearly all of the other G7 nations — Britain, Canada, France, Germany, Italy and Japan — have reacted coolly at best to the U.S.-Israeli military operation against Iran and have declined to participate, drawing Trump's ire even as he maintains the U.S. doesn't need their help.", 'location': '', 'reason': ''}]
+------------------------------
+URL: https://www.theverge.com/science/899891/nasa-moon-base-mars-nuclear-power-jared-isaacman
+Title: NASA wants to put a $20 billion base on the Moon
+Locations: [{'evidence': 'NASA Administrator Jared Isaacman has big plans for the future of the agency...', 'location': '', 'reason': ''}]
+------------------------------
